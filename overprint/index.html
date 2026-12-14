@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overprint theme documentation</title>
+<meta name="description" content="How to set up and use the Overprint Shopify theme by Studio Morgan.">
+<meta name="author" content="Studio Morgan">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+<h1>Overprint theme documentation</h1>
+<p class="meta">By Studio Morgan. Need help? Use the <a href="support/">support form</a>.</p>
+</header>
+<main id="main">
+<p>Overprint by Studio Morgan.</p>
+<p>This guide follows the theme editor from top to bottom: theme settings first, then each section in the order you meet it on the home page, then the other page types. Setting names are quoted exactly as they appear in the editor.</p>
+<p>Before you change code, duplicate your theme (Online Store &gt; Themes &gt; the three-dot menu &gt; Duplicate). Custom code isn't covered by theme support. For custom work, hire a <a href="https://www.shopify.com/partners/directory" rel="noopener">Shopify Partner</a>.</p>
+<nav class="toc" aria-labelledby="toc-heading">
+<h2 id="toc-heading">Contents</h2>
+<ol>
+<li><a href="#getting-started">Getting started</a><ol><li><a href="#install-the-theme">Install the theme</a></li><li><a href="#presets">Presets</a></li><li><a href="#how-pages-are-laid-out">How pages are laid out</a></li></ol></li>
+<li><a href="#theme-settings">Theme settings</a><ol><li><a href="#colors">Colors</a></li><li><a href="#typography">Typography</a></li><li><a href="#layout">Layout</a></li><li><a href="#products">Products</a></li><li><a href="#brand">Brand</a></li><li><a href="#social-media">Social media</a></li></ol></li>
+<li><a href="#header">Header</a><ol><li><a href="#announcement-bar">Announcement bar</a></li><li><a href="#header-2">Header</a></li></ol></li>
+<li><a href="#home-page">Home page</a><ol><li><a href="#featured-product">Featured product</a></li><li><a href="#product-rows">Product rows</a></li><li><a href="#product-list">Product list</a></li><li><a href="#notice-box">Notice box</a></li><li><a href="#other-sections-you-can-add">Other sections you can add</a></li></ol></li>
+<li><a href="#product-page">Product page</a></li>
+<li><a href="#the-color-swatch-strip">The color swatch strip</a></li>
+<li><a href="#collection-page">Collection page</a></li>
+<li><a href="#cart">Cart</a></li>
+<li><a href="#search">Search</a></li>
+<li><a href="#blog">Blog</a></li>
+<li><a href="#article">Article</a></li>
+<li><a href="#pages">Pages</a><ol><li><a href="#contact-page">Contact page</a></li></ol></li>
+<li><a href="#footer">Footer</a></li>
+<li><a href="#gift-cards">Gift cards</a></li>
+<li><a href="#password-page">Password page</a></li>
+<li><a href="#not-found-page">Not found page</a></li>
+<li><a href="#customer-accounts">Customer accounts</a></li>
+<li><a href="#accessibility-notes">Accessibility notes</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ol>
+</nav>
+<section aria-labelledby="getting-started">
+<h2 id="getting-started">Getting started</h2>
+<h3 id="install-the-theme">Install the theme</h3>
+<ol><li>In your Shopify admin, go to Online Store &gt; Themes.</li><li>Add Overprint from the Theme Store. It arrives in your theme library, unpublished.</li><li>Click Customize to open the theme editor. Nothing your customers see changes until you publish.</li><li>When the store looks right, click Publish.</li></ol>
+<h3 id="presets">Presets</h3>
+<p>Overprint comes with two presets. A preset is a starting set of colors and fonts. You can change every setting afterward.</p>
+<table>
+<thead><tr>
+<th scope="col">Preset</th>
+<th scope="col">Inks</th>
+<th scope="col">Paper</th>
+<th scope="col">Suits</th>
+</tr></thead><tbody>
+<tr><th scope="row">Overprint</th><td>Fluorescent pink and blue</td><td>Regular (#FBFAF6)</td><td>Shops with a large catalog, like stationery and paper goods</td></tr>
+<tr><th scope="row">Spread</th><td>Teal and bright red</td><td>Bright (#FFFFFE)</td><td>Makers with a few dozen pieces and a story behind each</td></tr>
+</tbody></table>
+<p>Both presets use the same sections and the same fonts. They differ only in color.</p>
+<h3 id="how-pages-are-laid-out">How pages are laid out</h3>
+<p>Each page opens on one item: a product, an article or a page heading. The rest follow in rows, with a dotted line (a leader) running from each name to its price. Past the rows with photos, products continue as a list with a small photo, the name and the price. Rules made of two ink lines separate the sections.</p>
+</section>
+<section aria-labelledby="theme-settings">
+<h2 id="theme-settings">Theme settings</h2>
+<p>Open theme settings from the gear icon in the theme editor.</p>
+<h3 id="colors">Colors</h3>
+<p>"Pick two inks and a paper. The theme mixes every tint from them and chooses which one each part of the page uses, so text stays readable."</p>
+<table>
+<thead><tr>
+<th scope="col">Setting</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Ink one"</th><td>The first ink. Buttons, accents and the first line of each rule.</td></tr>
+<tr><th scope="row">"Ink two"</th><td>The second ink. The announcement bar, accents and the second line of each rule. Where the two inks overlap they make a third color, used for the footer.</td></tr>
+<tr><th scope="row">"Black"</th><td>Carries body text. If it's too light to read on the paper, the theme uses a near-black instead.</td></tr>
+<tr><th scope="row">"Paper"</th><td>The page color. The two papers the presets use are Regular #FBFAF6 and Bright #FFFFFE.</td></tr>
+<tr><th scope="row">"Misregistration"</th><td>How far the two ink passes sit out of line on the store name and the section rules. Set to 0 for a clean print. Range 0 to 4px.</td></tr>
+</tbody></table>
+<p><strong>How the theme picks tints.</strong> Overprint treats each ink as if it were printed on your paper. Every lighter tint is that ink at a lower density over the same paper. You never pick a tint for text yourself. The theme assigns them by role, like rules, tinted boxes and hover states.</p>
+<p><strong>Readable text, whatever you pick.</strong> Small text in an ink needs a contrast ratio of at least 4.5:1 against the paper. If an ink falls short, the theme sets that ink's small text in black instead. Large headlines and the store name keep the ink. When this happens, a note appears at the top of the preview in the theme editor. Only you see it; customers don't.</p>
+<p><strong>Tips</strong></p>
+<ul><li>Pick inks that are clearly different from each other, like a warm and a cool color.</li><li>A pale ink, like yellow, works for rules and tints. Its small text will print in black.</li><li>Keep "Paper" light. The theme is designed for dark text on a light page.</li></ul>
+<h3 id="typography">Typography</h3>
+<table>
+<thead><tr>
+<th scope="col">Setting</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Headlines"</th><td>Product names, article headlines, section headings and the store name.</td></tr>
+<tr><th scope="row">"Body"</th><td>Descriptions, articles and most of the page.</td></tr>
+<tr><th scope="row">"Prices and small details"</th><td>Prices, the date and other small details. A monospaced font works best.</td></tr>
+<tr><th scope="row">"Body text size"</th><td>14px to 18px. Headings scale with it.</td></tr>
+</tbody></table>
+<p>All three fonts come from Shopify's font library, so they load fast and need no extra files. The presets use Bricolage Grotesque, IBM Plex Sans and IBM Plex Mono.</p>
+<h3 id="layout">Layout</h3>
+<table>
+<thead><tr>
+<th scope="col">Setting</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Page width"</th><td>"Narrow" or "Wide". The widest the page grows on a large screen.</td></tr>
+<tr><th scope="row">"Page margin"</th><td>The smallest space at the left and right edges, 10px to 100px.</td></tr>
+<tr><th scope="row">"Input corner radius"</th><td>Rounds the corners of form fields and buttons, 0px to 10px.</td></tr>
+</tbody></table>
+<h3 id="products">Products</h3>
+<table>
+<thead><tr>
+<th scope="col">Setting</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Show stock counts"</th><td>Shows "6 left" when a tracked variant is at or under the threshold. Counts are always real.</td></tr>
+<tr><th scope="row">"Low stock threshold"</th><td>At or under this many, the stock line shows the count. 1 to 30.</td></tr>
+</tbody></table>
+<p>Stock messages come only from real inventory. A product shows "In stock", "Low stock", "Sold out", "Available to order" (when it sells past zero) or a count. The theme never shows a countdown or an invented number.</p>
+<h3 id="brand">Brand</h3>
+<table>
+<thead><tr>
+<th scope="col">Setting</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Favicon"</th><td>Square, 180 x 180px recommended. Browsers show it at 32px in the tab and 180px on phone home screens.</td></tr>
+<tr><th scope="row">"Sharing image"</th><td>Appears when someone shares a link to the shop. Products, articles and collections use their own image. 1200 x 628px recommended.</td></tr>
+</tbody></table>
+<h3 id="social-media">Social media</h3>
+<p>"Links to the shop's social media pages. Only the ones you fill in appear, as icons in the footer and on the password page."</p>
+<p>Paste the full address of each page: "Instagram", "Facebook", "Pinterest", "TikTok", "X", "YouTube", "Tumblr", "Snapchat", "Vimeo".</p>
+</section>
+<section aria-labelledby="header">
+<h2 id="header">Header</h2>
+<p>The header group holds the announcement bar and the header.</p>
+<h3 id="announcement-bar">Announcement bar</h3>
+<p>A single line above the masthead.</p>
+<table>
+<thead><tr>
+<th scope="col">Setting</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Text"</th><td>The announcement. Bold, italic and links work.</td></tr>
+<tr><th scope="row">"Link"</th><td>Makes the whole bar a link. Optional.</td></tr>
+</tbody></table>
+<p>Remove the section to hide the bar.</p>
+<h3 id="header-2">Header</h3>
+<p>The masthead: the store name or logo, the date, the search box, the menu, the account link and the cart.</p>
+<table>
+<thead><tr>
+<th scope="col">Setting</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Logo"</th><td>Replaces the store name. Misregistration applies to the store name only. Any shape works: wide, square or tall.</td></tr>
+<tr><th scope="row">"Logo width"</th><td>60px to 400px.</td></tr>
+<tr><th scope="row">"Store name in capitals"</th><td>Applies when there is no logo.</td></tr>
+<tr><th scope="row">"Tagline"</th><td>A short line under the store name.</td></tr>
+<tr><th scope="row">"Show today's date"</th><td>The date in the masthead, in the shopper's own time zone and language.</td></tr>
+<tr><th scope="row">"Show suggestions as the shopper types"</th><td>Lists products, collections and pages under the search box in the header.</td></tr>
+<tr><th scope="row">"Main menu"</th><td>Top-level links run along the masthead; the menu button shows all three levels.</td></tr>
+<tr><th scope="row">"Customer account menu"</th><td>The menu shown in customer accounts.</td></tr>
+</tbody></table>
+<p>Menus are built in Online Store &gt; Navigation. On phones, the main menu opens from the menu button.</p>
+</section>
+<section aria-labelledby="home-page">
+<h2 id="home-page">Home page</h2>
+<p>The home page template comes with four sections, in this order. You can add, remove and reorder sections.</p>
+<h3 id="featured-product">Featured product</h3>
+<p>The lead story: one product, large, with its photo, description and buy button.</p>
+<table>
+<thead><tr>
+<th scope="col">Setting</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Collection"</th><td>Shows the collection's first product, with the collection's name above the product heading.</td></tr>
+<tr><th scope="row">"Product"</th><td>Pick one to use it instead of the collection's first product.</td></tr>
+<tr><th scope="row">"Headline"</th><td>Leave blank to use the product's name.</td></tr>
+<tr><th scope="row">"Description"</th><td>Leave blank to use the start of the product description.</td></tr>
+<tr><th scope="row">"Show product description"</th><td>Shows or hides the description.</td></tr>
+<tr><th scope="row">"Drop cap on the description"</th><td>A large first letter in ink.</td></tr>
+<tr><th scope="row">"Show the add to cart button"</th><td>Lets shoppers buy from the home page.</td></tr>
+<tr><th scope="row">"Show stock line"</th><td>A line under the price that counts the color options and gives the stock from real inventory, like "Four covers · In stock".</td></tr>
+<tr><th scope="row">"Stock line note"</th><td>Text at the end of the stock line, like Ships in 1–2 days.</td></tr>
+<tr><th scope="row">"Stories beside it on desktop"</th><td>The next products in the collection, beside the featured one on screens 990px and wider. 0 to 2.</td></tr>
+</tbody></table>
+<p>Blocks: "Custom Liquid" and app blocks.</p>
+<p>If the product has a video or 3D model, it plays in the photo strip.</p>
+<h3 id="product-rows">Product rows</h3>
+<p>Products with a photo, a short description and a leader to the price.</p>
+<table>
+<thead><tr>
+<th scope="col">Setting</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Heading"</th><td>The section heading.</td></tr>
+<tr><th scope="row">"Collection"</th><td>The products to show.</td></tr>
+<tr><th scope="row">"Rows"</th><td>1 to 12.</td></tr>
+<tr><th scope="row">"Skip the first"</th><td>Skip products another section on the page already shows. Set it to 1 when the featured product comes from the same collection.</td></tr>
+<tr><th scope="row">"Hide the first rows on desktop"</th><td>On screens 990px and wider, hide the rows the featured product above already shows beside it. Match it to "Stories beside it on desktop".</td></tr>
+<tr><th scope="row">"Row photo shape"</th><td>"Portrait (4:5)", "Square" or "Original ratio".</td></tr>
+<tr><th scope="row">"Show product description"</th><td>Shows or hides the short description.</td></tr>
+</tbody></table>
+<h3 id="product-list">Product list</h3>
+<p>The rest of a collection as a compact list: a small photo, the name, a leader and the price.</p>
+<table>
+<thead><tr>
+<th scope="col">Setting</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Heading"</th><td>The section heading.</td></tr>
+<tr><th scope="row">"Collection"</th><td>The products to list.</td></tr>
+<tr><th scope="row">"Products listed"</th><td>1 to 40.</td></tr>
+<tr><th scope="row">"Skip the first"</th><td>Skip products another section on the page already shows. Set it to the products the sections above already show.</td></tr>
+<tr><th scope="row">"Show the product count"</th><td>Shows how many more products the collection has, with a link to it.</td></tr>
+</tbody></table>
+<h3 id="notice-box">Notice box</h3>
+<p>A boxed note for a sale, a shipping deadline or news.</p>
+<table>
+<thead><tr>
+<th scope="col">Setting</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Background"</th><td>"Paper", "Ink one tint" or "Ink two tint".</td></tr>
+</tbody></table>
+<p>Blocks: "Heading", "Text" and "Button" (with "Button label" and "Link"). Reorder or remove them as you like.</p>
+<h3 id="other-sections-you-can-add">Other sections you can add</h3>
+<table>
+<thead><tr>
+<th scope="col">Section</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Collection list"</th><td>Your collections with their images. "Collections": leave blank to show every collection. "Collections per page" applies when the list shows all collections.</td></tr>
+<tr><th scope="row">"Email signup"</th><td>A heading, a line of text and an email field. Signups go to Customers in your admin, marked as subscribed.</td></tr>
+<tr><th scope="row">"Custom Liquid"</th><td>A heading and your own Liquid code.</td></tr>
+<tr><th scope="row">"Custom section"</th><td>An empty section with a "Background" image, for "Text" blocks and "Group" blocks ("Column" or "Row").</td></tr>
+</tbody></table>
+<p><strong>Group block settings:</strong> "Layout direction" ("Horizontal" or "Vertical"), "Alignment" ("Left", "Center" or "Right") and "Padding".</p>
+<p><strong>Text block settings:</strong> "Text", "Text style" ("Heading", "Subheading" or "Normal text") and "Alignment".</p>
+</section>
+<section aria-labelledby="product-page">
+<h2 id="product-page">Product page</h2>
+<p>The product section is built from blocks. Drag them to change the order. Each block appears once, except "Text" and "Custom Liquid".</p>
+<table>
+<thead><tr>
+<th scope="col">Block</th>
+<th scope="col">What it shows</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Kicker"</th><td>The product type, then one badge if it applies: Sold out, Low stock, Sale (a compare-at price above the price) or New (products tagged "new").</td></tr>
+<tr><th scope="row">"Heading"</th><td>The product name.</td></tr>
+<tr><th scope="row">"Description"</th><td>A line under the heading. Leave blank to use the product's custom.deck metafield or the description's first paragraph.</td></tr>
+<tr><th scope="row">"Price"</th><td>The price, sale price and unit price. "Show tax line" adds the tax and shipping note.</td></tr>
+<tr><th scope="row">"Stock line"</th><td>The selected variant's stock, from real inventory.</td></tr>
+<tr><th scope="row">"Variant picker"</th><td>Buttons for each option. Options with colors show as swatches (see below).</td></tr>
+<tr><th scope="row">"Quantity"</th><td>The quantity field.</td></tr>
+<tr><th scope="row">"Buy buttons"</th><td>Add to cart. "Show accelerated checkout buttons": the payment buttons are Shopify's own and follow its styling.</td></tr>
+<tr><th scope="row">"Pickup availability"</th><td>Shows whether the product can be picked up at a location. Needs local pickup set up in Settings &gt; Shipping and delivery.</td></tr>
+<tr><th scope="row">"Description"</th><td>The full product description. "Drop cap on the description" adds a large first letter.</td></tr>
+<tr><th scope="row">"Text"</th><td>Any text you write, like a shipping note.</td></tr>
+<tr><th scope="row">"Specifications"</th><td>A short table under a "Heading". "Rows": one per line, like Size: A5. Leave blank to use the product's custom.specifications metafield.</td></tr>
+<tr><th scope="row">"Custom Liquid"</th><td>Your own Liquid code.</td></tr>
+</tbody></table>
+<p><strong>Photos, video and 3D.</strong> All of a product's media appear in a strip. Videos play in place, and 3D models can be turned and viewed in your room on supported phones.</p>
+<p><strong>Subscriptions.</strong> If a product has selling plans, the shopper picks one-time purchase or a plan, and the price at the top follows the choice.</p>
+<p><strong>Gift cards.</strong> A gift card product shows a "Send as a gift" option, with the recipient's email, name, a message and a send date.</p>
+<p>Below the product section:</p>
+<table>
+<thead><tr>
+<th scope="col">Section</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Complementary products"</th><td>Lists the products set as complementary in the Search and Discovery app. Nothing shows on a product that has none. "Heading" and "Products listed" (2 to 10).</td></tr>
+<tr><th scope="row">"Related products"</th><td>Shopify's recommendations for this product. "Heading" and "Products listed" (2 to 10).</td></tr>
+</tbody></table>
+</section>
+<section aria-labelledby="the-color-swatch-strip">
+<h2 id="the-color-swatch-strip">The color swatch strip</h2>
+<p>Two places show swatches.</p>
+<p><strong>On the product page.</strong> The "Variant picker" shows any option whose values have colors as swatches, like Color, Cover or Glaze. Sizes and other options stay as buttons. A value's color comes from its swatch in Shopify (set on the option value in the product's options). If a value has no swatch of its own, the theme uses "Swatch colors" in the "Variant picker" block: one per line, like Cobalt: #1E6FD9.</p>
+<p><strong>At the bottom of every page.</strong> "Show color swatches" in the footer adds a strip of the theme's inks and tints. It shows the colors your store prints with. Turn it off in the "Footer" section.</p>
+</section>
+<section aria-labelledby="collection-page">
+<h2 id="collection-page">Collection page</h2>
+<table>
+<thead><tr>
+<th scope="col">Setting</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Products per page"</th><td>8 to 50.</td></tr>
+<tr><th scope="row">"Rows with photos"</th><td>The number of rows with a photo after the first product. The rest of the page lists name and price. 0 to 12.</td></tr>
+<tr><th scope="row">"Row photo shape"</th><td>"Portrait (4:5)", "Square" or "Original ratio".</td></tr>
+<tr><th scope="row">"Show product description"</th><td>A short description in each row.</td></tr>
+<tr><th scope="row">"Show add to cart on the first product"</th><td>A buy button on the collection's lead product.</td></tr>
+<tr><th scope="row">"Enable filtering"</th><td>Filters come from the Search and Discovery app.</td></tr>
+<tr><th scope="row">"Enable sorting"</th><td>A sort menu.</td></tr>
+</tbody></table>
+<p>The collection's description appears under its title. Its image, if set in the admin, appears as a lead image.</p>
+<p><strong>Filters.</strong> Install Shopify's free Search and Discovery app to choose which filters show: availability, price, product type, vendor, tags or your own metafields. On phones, filters open from the "Filter" button.</p>
+<p><strong>Collections page.</strong> The list of all collections uses the "Collection list" section described above.</p>
+</section>
+<section aria-labelledby="cart">
+<h2 id="cart">Cart</h2>
+<p>The cart is a page. Shoppers change quantities and remove items there.</p>
+<table>
+<thead><tr>
+<th scope="col">Setting</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Show the order note"</th><td>A box where the shopper can leave a note with the order.</td></tr>
+<tr><th scope="row">"Collection for the empty cart"</th><td>The empty cart links to this collection. Leave blank to link to all products.</td></tr>
+</tbody></table>
+<p>Unit prices and selling plans show on each line.</p>
+</section>
+<section aria-labelledby="search">
+<h2 id="search">Search</h2>
+<p>The search page shows products, articles and pages.</p>
+<table>
+<thead><tr>
+<th scope="col">Setting</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Results per page"</th><td>8 to 48.</td></tr>
+<tr><th scope="row">"Row photo shape"</th><td>"Portrait (4:5)", "Square" or "Original ratio".</td></tr>
+<tr><th scope="row">"Show product description"</th><td>A short description in each row.</td></tr>
+<tr><th scope="row">"Enable filtering"</th><td>Filters come from the Search and Discovery app.</td></tr>
+<tr><th scope="row">"Enable sorting"</th><td>A sort menu for product results.</td></tr>
+<tr><th scope="row">"Collection for no results"</th><td>A search with no results links to this collection. Leave blank to link to all products.</td></tr>
+</tbody></table>
+<p>Suggestions as the shopper types are set in the "Header" section.</p>
+</section>
+<section aria-labelledby="blog">
+<h2 id="blog">Blog</h2>
+<table>
+<thead><tr>
+<th scope="col">Setting</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Articles per page"</th><td>4 to 48.</td></tr>
+<tr><th scope="row">"Rows with photos"</th><td>The number of articles with a photo. The rest appear in a list by headline and date. 0 to 12.</td></tr>
+<tr><th scope="row">"Show topic filter (the blog's tags)"</th><td>Links to each tag, so readers can see one topic.</td></tr>
+<tr><th scope="row">"Show the author"</th><td>The author's name in each row.</td></tr>
+</tbody></table>
+</section>
+<section aria-labelledby="article">
+<h2 id="article">Article</h2>
+<p>The article section is built from blocks, like the product page.</p>
+<table>
+<thead><tr>
+<th scope="col">Block or setting</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Show the excerpt as a deck"</th><td>The article's excerpt as a line under the heading.</td></tr>
+<tr><th scope="row">"Show previous and next articles"</th><td>Links to the articles before and after this one.</td></tr>
+<tr><th scope="row">"Kicker"</th><td>The article's first tag, or the blog's name.</td></tr>
+<tr><th scope="row">"Heading"</th><td>The article title.</td></tr>
+<tr><th scope="row">"Description"</th><td>The excerpt, when "Show the excerpt as a deck" is on.</td></tr>
+<tr><th scope="row">"Byline"</th><td>The date. "Show the author" adds the author's name.</td></tr>
+<tr><th scope="row">"Image"</th><td>The article's featured image.</td></tr>
+<tr><th scope="row">"Body"</th><td>The article text. "Drop cap on the description" adds a large first letter.</td></tr>
+<tr><th scope="row">"Share"</th><td>A link to copy the article's address.</td></tr>
+</tbody></table>
+<p>Articles support headings, lists, quotes, tables and images with captions. Comments appear under the article when the blog allows them (Online Store &gt; Blog posts &gt; Manage blogs).</p>
+</section>
+<section aria-labelledby="pages">
+<h2 id="pages">Pages</h2>
+<table>
+<thead><tr>
+<th scope="col">Setting</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Description"</th><td>A short line under the heading.</td></tr>
+<tr><th scope="row">"Drop cap on the description"</th><td>A large first letter in ink.</td></tr>
+<tr><th scope="row">"Narrow single column"</th><td>For long text such as policies: one column about 70 characters wide, however long. Otherwise, text of 350 words or more runs in two columns on desktop.</td></tr>
+</tbody></table>
+<h3 id="contact-page">Contact page</h3>
+<p>Assign the "page.contact" template to a page (Online Store &gt; Pages &gt; the page &gt; Theme template).</p>
+<table>
+<thead><tr>
+<th scope="col">Setting</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Description"</th><td>A short line under the heading.</td></tr>
+<tr><th scope="row">"Show a phone field"</th><td>Adds an optional phone field.</td></tr>
+</tbody></table>
+<p>Messages go to your store's contact email.</p>
+</section>
+<section aria-labelledby="footer">
+<h2 id="footer">Footer</h2>
+<table>
+<thead><tr>
+<th scope="col">Setting</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Show color swatches"</th><td>A strip of the theme's inks and tints at the bottom of the page.</td></tr>
+<tr><th scope="row">"Show payment icons"</th><td>The card and wallet icons for the payment methods the shop accepts, on a small line under the copyright. Shopify doesn't require them.</td></tr>
+<tr><th scope="row">"Show "Powered by Shopify""</th><td>Adds the line after the copyright.</td></tr>
+<tr><th scope="row">"Show social media icons"</th><td>Links to the shop's social media pages. Fill them in under theme settings &gt; Social media.</td></tr>
+<tr><th scope="row">"Show Follow on Shop"</th><td>Customers can follow the shop in the Shop app. Requires the Shop sales channel.</td></tr>
+<tr><th scope="row">"Show country and language selectors"</th><td>The selectors appear when the shop sells to more than one country or in more than one language (Settings &gt; Markets, Settings &gt; Languages).</td></tr>
+</tbody></table>
+<p>Blocks (up to 8): "About" (a "Heading" and "Text", up to 2), "Links" (a "Heading" and a "Footer menu") and "Subscribe" (a "Heading", "Text" and an email field, 1 only).</p>
+</section>
+<section aria-labelledby="gift-cards">
+<h2 id="gift-cards">Gift cards</h2>
+<p>When a customer receives a gift card, the gift card page shows the code, the balance, the expiry date, a QR code, a print button and "Add to Apple Wallet". Its colors and fonts follow your theme settings. There are no settings for this page.</p>
+</section>
+<section aria-labelledby="password-page">
+<h2 id="password-page">Password page</h2>
+<p>Shown while your store is password protected (Online Store &gt; Preferences).</p>
+<table>
+<thead><tr>
+<th scope="col">Setting</th>
+<th scope="col">What it does</th>
+</tr></thead><tbody>
+<tr><th scope="row">"Logo"</th><td>Replaces the store name. Misregistration applies to the store name only.</td></tr>
+<tr><th scope="row">"Logo width"</th><td>60px to 400px.</td></tr>
+<tr><th scope="row">"Heading"</th><td>The page heading.</td></tr>
+<tr><th scope="row">"Text"</th><td>Leave blank to use the password page message from Online Store &gt; Preferences.</td></tr>
+<tr><th scope="row">"Show email signup"</th><td>Lets visitors join your list before you open.</td></tr>
+<tr><th scope="row">"Show social media icons"</th><td>The icons from theme settings &gt; Social media.</td></tr>
+</tbody></table>
+</section>
+<section aria-labelledby="not-found-page">
+<h2 id="not-found-page">Not found page</h2>
+<p>"Text": the message on the 404 page, with a search box and a link to all products.</p>
+</section>
+<section aria-labelledby="customer-accounts">
+<h2 id="customer-accounts">Customer accounts</h2>
+<p>Overprint styles the classic customer account pages: log in, register, account, order, addresses, activate and reset password. If you use Shopify's new customer accounts (Settings &gt; Customer accounts), Shopify hosts those pages, and the header's account link goes there.</p>
+</section>
+<section aria-labelledby="accessibility-notes">
+<h2 id="accessibility-notes">Accessibility notes</h2>
+<ul><li><strong>Contrast.</strong> Small text never prints in an ink that falls under 4.5:1 on your paper. Body text in "Black" is checked against the paper as well.</li><li><strong>Keyboard.</strong> Every link, button and field can be reached with the Tab key and shows a visible focus outline. The first Tab stop is a "Skip to content" link.</li><li><strong>Screen readers.</strong> Landmarks, headings and labels are in place. Cart updates, search suggestions and form messages are announced. Decorative marks (rules, registration marks) are hidden from screen readers.</li><li><strong>Images.</strong> Add alt text to your product photos and images in the admin. The theme uses it everywhere the image appears. In lists, the small photo sits inside the item's link, so it doesn't repeat the name.</li><li><strong>Zoom and motion.</strong> Pages reflow at 200% zoom. Videos play only when the shopper starts them.</li></ul>
+</section>
+<section aria-labelledby="faq">
+<h2 id="faq">FAQ</h2>
+<h3 id="why-is-some-of-my-ink-colored-text-black">Why is some of my ink-colored text black?</h3>
+<p>The ink is too light to read at small sizes on your paper (under 4.5:1). The theme sets that small text in black. Pick a darker ink, or keep the ink for rules and headlines.</p>
+<h3 id="how-do-i-remove-the-offset-look-on-the-store-name-and-rules">How do I remove the offset look on the store name and rules?</h3>
+<p>Set "Misregistration" to 0 in theme settings &gt; Colors.</p>
+<h3 id="why-don-t-my-swatches-show">Why don't my swatches show?</h3>
+<p>The option values need colors. Add a swatch to each value in the product's options, or list the colors in "Swatch colors" in the "Variant picker" block.</p>
+<h3 id="why-doesn-t-the-filter-panel-appear">Why doesn't the filter panel appear?</h3>
+<p>Turn on "Enable filtering" on the collection or search page, and set up filters in the Search and Discovery app.</p>
+<h3 id="why-does-the-home-page-show-the-same-product-twice">Why does the home page show the same product twice?</h3>
+<p>The featured product and the product rows use the same collection. Set "Skip the first" on "Product rows" to 1, and on "Product list" to the number of products the sections above already show.</p>
+<h3 id="where-does-low-stock-come-from">Where does "Low stock" come from?</h3>
+<p>Real inventory. A product shows it when the tracked quantity is at or under "Low stock threshold" in theme settings &gt; Products, and "Show stock counts" is on.</p>
+<h3 id="how-do-i-show-a-short-line-under-a-product-s-heading-on-every-product">How do I show a short line under a product's heading on every product?</h3>
+<p>Create a product metafield named custom.deck (single line text) and fill it in. The "Description" block uses it when its own field is blank. Specifications work the same way with custom.specifications (multi-line text).</p>
+<h3 id="can-i-use-my-own-fonts">Can I use my own fonts?</h3>
+<p>Overprint uses fonts from Shopify's font library only. Pick them in theme settings &gt; Typography.</p>
+<h3 id="does-the-theme-support-other-languages">Does the theme support other languages?</h3>
+<p>Yes. Translate the theme's text in Online Store &gt; Themes &gt; the three-dot menu &gt; Edit default theme content, or with the Translate &amp; Adapt app.</p>
+<h3 id="how-do-i-get-help">How do I get help?</h3>
+<p>Use <a href="support/">the support form</a>. Include your store's address, what you expected and what happened, and a screenshot if you can. We reply within two business days.</p>
+</section>
+</main>
+<footer class="site">
+<p>Overprint is a Shopify theme by Studio Morgan. Questions: <a href="support/">support form</a>.</p>
+</footer>
+</body>
+</html>
