@@ -16,12 +16,6 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html" aria-current="page"><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Studio Morgan</a>
-    <nav aria-label="Site">
-      <ul class="nav">
-        <li><a href="themes/overprint/">Overprint</a></li>
-        <li><a href="about/">About</a></li>
-      </ul>
-    </nav>
   </div>
 </header>
 
@@ -30,13 +24,13 @@
 
     <section class="intro">
       <h1>A creative studio for fun projects.</h1>
-      <p class="lead">We make a Shopify theme and four puzzle and coloring books. What they share is print: two ink colors, ruled grids, patterns made to be colored in.</p>
-      <ol class="cat" aria-label="Everything we make, by number">
+      <p class="lead" id="cat-lead">Our current endeavors</p>
+      <ol class="cat" aria-labelledby="cat-lead">
         <li><a href="#no-001"><span class="no">001</span><span class="dot k-coloring" aria-hidden="true"></span><span class="title">Beautiful Geometry</span><span class="kind">coloring book</span></a></li>
         <li><a href="#no-002"><span class="no">002</span><span class="dot k-coloring" aria-hidden="true"></span><span class="title">Color by Number</span><span class="kind">coloring book</span></a></li>
         <li><a href="#no-003"><span class="no">003</span><span class="dot k-puzzle" aria-hidden="true"></span><span class="title">Satisfying Suguru</span><span class="kind">puzzle book</span></a></li>
         <li><a href="#no-004"><span class="no">004</span><span class="dot k-puzzle" aria-hidden="true"></span><span class="title">Calming Kakuro</span><span class="kind">puzzle book</span></a></li>
-        <li><a href="#no-005"><span class="no">005</span><span class="dot k-theme" aria-hidden="true"></span><span class="title">Overprint</span><span class="kind">Shopify theme</span></a></li>
+        <li><a href="themes/overprint/"><span class="no">005</span><span class="dot k-theme" aria-hidden="true"></span><span class="title">Overprint</span><span class="kind">Shopify theme</span></a></li>
       </ol>
     </section>
 
@@ -44,15 +38,17 @@
       <h2 class="label" id="theme-label">Shopify theme</h2>
       <div class="feature">
         <figure class="frame">
+          <a href="themes/overprint/" tabindex="-1" aria-hidden="true">
           <picture>
             <source media="(min-width: 46rem)" srcset="assets/overprint-desktop.jpg" width="1200" height="843">
             <img src="assets/overprint-phone.jpg" width="780" height="900" alt="A stationery store's home page in the Overprint theme: a blue store name on cream paper under a blue bar, and one notebook shown large.">
           </picture>
+          </a>
         </figure>
         <div id="no-005">
-          <p class="chip"><span class="dot k-theme" aria-hidden="true"></span>No. 005</p>
-          <h3>Overprint</h3>
-          <p>A Shopify theme built on two-color riso printing, in two presets.</p>
+          <p class="chip"><span class="dot k-theme" aria-hidden="true"></span><span class="visually-hidden">Number </span>005</p>
+          <h3><a href="themes/overprint/">Overprint</a></h3>
+          <p>A Shopify theme built on two-color riso printing.</p>
           <a class="more" href="themes/overprint/">Overprint: price and support</a>
         </div>
       </div>
@@ -64,38 +60,38 @@
         <ul class="books">
           <li id="no-001">
             <figure class="frame">
-              <img src="assets/beautiful-geometry.jpg" width="440" height="569" alt="Cover of Beautiful Geometry, a coloring book for adults, with an orange and purple geometric pattern.">
+              <a href="https://www.amazon.com/dp/B0HGTNDMKJ" tabindex="-1" aria-hidden="true"><img src="assets/beautiful-geometry.jpg" width="440" height="569" alt="Cover of Beautiful Geometry, a coloring book for adults, with an orange and purple geometric pattern."></a>
             </figure>
-            <p class="chip"><span class="dot k-coloring" aria-hidden="true"></span>No. 001</p>
-            <h3>Beautiful Geometry</h3>
-            <p>A coloring book of 50 geometric patterns for adults and teens.</p>
+            <p class="chip"><span class="dot k-coloring" aria-hidden="true"></span><span class="visually-hidden">Number </span>001</p>
+            <h3><a href="https://www.amazon.com/dp/B0HGTNDMKJ">Beautiful Geometry</a></h3>
+            <p>Relax and unwind with Beautiful Geometry, a collection of 50 geometric patterns to color!</p>
             <a class="more" href="https://www.amazon.com/dp/B0HGTNDMKJ">Beautiful Geometry on Amazon</a>
           </li>
           <li id="no-002">
             <figure class="frame">
-              <img src="assets/beautiful-geometry-color-by-number.jpg" width="440" height="569" alt="Cover of Beautiful Geometry Color by Number, with a green and blue woven pattern.">
+              <a href="https://www.amazon.com/dp/B0HLR366K1" tabindex="-1" aria-hidden="true"><img src="assets/beautiful-geometry-color-by-number.jpg" width="440" height="569" alt="Cover of Beautiful Geometry Color by Number, with a green and blue woven pattern."></a>
             </figure>
-            <p class="chip"><span class="dot k-coloring" aria-hidden="true"></span>No. 002</p>
-            <h3>Beautiful Geometry Color by Number</h3>
-            <p>50 geometric patterns to color by number, with a 24-color chart.</p>
+            <p class="chip"><span class="dot k-coloring" aria-hidden="true"></span><span class="visually-hidden">Number </span>002</p>
+            <h3><a href="https://www.amazon.com/dp/B0HLR366K1">Beautiful Geometry Color by Number</a></h3>
+            <p>Relax and unwind with Beautiful Geometry Color by Number, a collection of 50 geometric and mandala patterns to color!</p>
             <a class="more" href="https://www.amazon.com/dp/B0HLR366K1">Color by Number on Amazon</a>
           </li>
           <li id="no-003">
             <figure class="frame">
-              <img src="assets/satisfying-suguru.jpg" width="440" height="679" alt="Cover of Satisfying Suguru, number logic puzzles, with a puzzle grid in blue and tan.">
+              <a href="https://www.amazon.com/dp/B0HHC65DPF" tabindex="-1" aria-hidden="true"><img src="assets/satisfying-suguru.jpg" width="440" height="679" alt="Cover of Satisfying Suguru, number logic puzzles, with a puzzle grid in blue and tan."></a>
             </figure>
-            <p class="chip"><span class="dot k-puzzle" aria-hidden="true"></span>No. 003</p>
-            <h3>Satisfying Suguru</h3>
-            <p>88 number logic puzzles from easy to expert, one large grid per page.</p>
+            <p class="chip"><span class="dot k-puzzle" aria-hidden="true"></span><span class="visually-hidden">Number </span>003</p>
+            <h3><a href="https://www.amazon.com/dp/B0HHC65DPF">Satisfying Suguru</a></h3>
+            <p>Sharpen your mind with Satisfying Suguru, a collection of 88 number logic puzzles.</p>
             <a class="more" href="https://www.amazon.com/dp/B0HHC65DPF">Satisfying Suguru on Amazon</a>
           </li>
           <li id="no-004">
             <figure class="frame">
-              <img src="assets/calming-kakuro.jpg" width="440" height="679" alt="Cover of Calming Kakuro, number crossword puzzles, with a puzzle grid in mint and navy.">
+              <a href="https://www.amazon.com/dp/B0HJ7R927T" tabindex="-1" aria-hidden="true"><img src="assets/calming-kakuro.jpg" width="440" height="679" alt="Cover of Calming Kakuro, number crossword puzzles, with a puzzle grid in mint and navy."></a>
             </figure>
-            <p class="chip"><span class="dot k-puzzle" aria-hidden="true"></span>No. 004</p>
-            <h3>Calming Kakuro</h3>
-            <p>88 number crossword puzzles from warm-up to master, one large grid per page.</p>
+            <p class="chip"><span class="dot k-puzzle" aria-hidden="true"></span><span class="visually-hidden">Number </span>004</p>
+            <h3><a href="https://www.amazon.com/dp/B0HJ7R927T">Calming Kakuro</a></h3>
+            <p>Relax your mind with Calming Kakuro, a collection of 88 cross-sum puzzles.</p>
             <a class="more" href="https://www.amazon.com/dp/B0HJ7R927T">Calming Kakuro on Amazon</a>
           </li>
         </ul>
@@ -119,13 +115,6 @@
 <footer class="foot">
   <div class="wrap">
     <p>&copy; 2026 Studio Morgan</p>
-    <nav aria-label="Footer">
-      <ul class="nav">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="themes/overprint/">Overprint</a></li>
-        <li><a href="about/">About</a></li>
-      </ul>
-    </nav>
   </div>
 </footer>
 </body>
