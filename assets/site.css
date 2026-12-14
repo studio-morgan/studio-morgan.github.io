@@ -1,0 +1,554 @@
+/* Studio Morgan. Hand-written, no framework. Fonts are served from this site.
+   Look: Catalog. Familjen Grotesk for words, DM Mono for numbers, white ground, ink #111.
+   Every product has a number. Four dots, orange to blue, are the mark; one dot marks each kind of product. */
+
+@font-face {
+  font-family: "Familjen Grotesk";
+  src: url("fonts/FamiljenGrotesk.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Mono";
+  src: url("fonts/DMMono.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --ground: #ffffff;
+  --ink: #111111;
+  --muted: #666666;
+  --rule: #111111;
+  --hair: #d5d5d5;
+  --orange: #de6b4f;
+  --pink: #be538a;
+  --purple: #814fae;
+  --blue: #2552aa;
+  --wrap: 68rem;
+  --pad: 1.25rem;
+  --sans: "Familjen Grotesk", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --mono: "DM Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.09rem;
+  line-height: 1.55;
+}
+
+picture {
+  display: block;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+
+.skip {
+  position: absolute;
+  left: var(--pad);
+  top: -4rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--ink);
+  color: #ffffff;
+}
+
+.skip:focus {
+  top: 0.5rem;
+}
+
+.wrap {
+  width: 100%;
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 0 var(--pad);
+}
+
+/* The dots. Sizes are set in em so they follow the text they sit beside. */
+
+.dot {
+  display: inline-block;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  width: 0.6em;
+  height: 0.6em;
+  border-radius: 50%;
+  background: var(--ink);
+}
+
+.k-coloring { background: var(--orange); }
+.k-puzzle { background: var(--pink); }
+.k-next { background: var(--purple); }
+.k-theme { background: var(--blue); }
+
+.dots {
+  display: inline-flex;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  align-items: center;
+  gap: 0.14em;
+}
+
+.dots i {
+  display: block;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  width: 0.42em;
+  height: 0.42em;
+  border-radius: 50%;
+}
+
+.dots i:nth-child(1) { background: var(--orange); }
+.dots i:nth-child(2) { background: var(--pink); }
+.dots i:nth-child(3) { background: var(--purple); }
+.dots i:nth-child(4) { background: var(--blue); }
+
+/* Header */
+
+.top {
+  border-bottom: 1.5px solid var(--rule);
+}
+
+.top .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.25rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  padding: 0.3rem 0;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav a {
+  display: inline-block;
+  padding: 0.35rem 0;
+  color: var(--ink);
+}
+
+.nav a[aria-current="page"] {
+  font-weight: 700;
+  text-decoration-thickness: 2px;
+}
+
+/* Headings and text */
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+h1 {
+  max-width: 14em;
+  text-wrap: balance;
+  font-size: clamp(2.6rem, 10vw, 4.75rem);
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+}
+
+.label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+p {
+  margin: 0;
+}
+
+.lead {
+  max-width: 34em;
+  margin-top: 1.25rem;
+  font-size: 1.1875rem;
+  line-height: 1.5;
+}
+
+.intro {
+  padding: 2.5rem 0 2.25rem;
+}
+
+.band {
+  padding: 1.5rem 0 2.5rem;
+  border-top: 1.5px solid var(--rule);
+}
+
+.band > .label {
+  margin-bottom: 1.25rem;
+}
+
+.prose {
+  max-width: 34em;
+}
+
+.prose p + p {
+  margin-top: 0.9rem;
+}
+
+.small {
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+/* The catalog: every product by number, with one dot for its kind. */
+
+.cat {
+  max-width: 34em;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--rule);
+}
+
+.cat li {
+  border-bottom: 1px solid var(--hair);
+}
+
+.cat a {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.6rem 0;
+  color: var(--ink);
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+.cat a:hover .title {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.cat .no {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  font-family: var(--mono);
+  font-size: 0.86rem;
+}
+
+.cat .title {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  min-width: 0;
+}
+
+.cat .kind {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  margin-left: auto;
+  padding-left: 0.5rem;
+  color: var(--muted);
+  font-size: 0.87rem;
+  white-space: nowrap;
+}
+
+/* The number on a product, like a label on a box. */
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  margin-bottom: 0.6rem;
+  padding: 0.38em 0.6em 0.36em;
+  border: 1.5px solid var(--rule);
+  border-radius: 0.35em;
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.chip .dot {
+  width: 0.62em;
+  height: 0.62em;
+}
+
+.intro .chip {
+  margin-bottom: 1rem;
+}
+
+/* Pictures sit in a thin frame with a paper margin, like a mounted print. */
+
+.frame {
+  margin: 0;
+  padding: 0.4rem;
+  border: 1px solid var(--rule);
+  background: var(--ground);
+}
+
+/* Front page: the theme */
+
+.feature {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.feature h3 {
+  font-size: 1.75rem;
+}
+
+.feature p {
+  max-width: 30em;
+  margin-top: 0.5rem;
+}
+
+.more {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.25rem 0;
+  font-weight: 700;
+}
+
+/* Front page: the books */
+
+.books {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.books .chip {
+  margin: 0.85rem 0 0;
+}
+
+.books h3 {
+  margin-top: 0.6rem;
+  font-size: 1.0625rem;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+.books p {
+  margin-top: 0.35rem;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+.books .more {
+  margin-top: 0.4rem;
+  font-size: 0.9375rem;
+}
+
+.note {
+  margin-top: 1.75rem;
+}
+
+/* Contact lines and fact lists */
+
+.facts {
+  display: grid;
+  gap: 0;
+  max-width: 44em;
+  margin: 0;
+}
+
+.facts div {
+  padding: 0.8rem 0;
+  border-top: 1px solid var(--hair);
+}
+
+.facts div:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.facts dt {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.facts dd {
+  margin: 0.2rem 0 0;
+  overflow-wrap: anywhere;
+}
+
+/* Overprint page */
+
+.presets {
+  display: grid;
+  gap: 2rem;
+}
+
+.presets h3 {
+  margin-top: 0.9rem;
+}
+
+.presets p {
+  max-width: 30em;
+  margin-top: 0.4rem;
+}
+
+.support {
+  max-width: 46em;
+  padding: 1.25rem;
+  border: 1.5px solid var(--rule);
+  border-radius: 0.35rem;
+}
+
+.support > p {
+  margin-bottom: 1rem;
+  font-size: 1.1875rem;
+  overflow-wrap: anywhere;
+}
+
+.plain {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.plain li + li {
+  margin-top: 0.5rem;
+}
+
+/* Footer */
+
+.foot {
+  margin-top: 1rem;
+  border-top: 1.5px solid var(--rule);
+}
+
+.foot .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.25rem;
+  padding-top: 1.25rem;
+  padding-bottom: 2rem;
+  font-size: 0.9375rem;
+}
+
+.foot p {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+}
+
+.foot a {
+  color: var(--ink);
+}
+
+@media (min-width: 46rem) {
+  :root {
+    --pad: 2rem;
+  }
+
+  body {
+    font-size: 1.125rem;
+  }
+
+  .brand {
+    font-size: 1.3rem;
+  }
+
+  .intro {
+    padding: 4.5rem 0 4rem;
+  }
+
+  .band {
+    display: grid;
+    grid-template-columns: 11rem minmax(0, 1fr);
+    gap: 0 2rem;
+    padding: 2rem 0 3.5rem;
+  }
+
+  .band > .label {
+    margin: 0.3rem 0 0;
+  }
+
+  .feature {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    align-items: start;
+    gap: 2rem;
+  }
+
+  .books {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2rem;
+  }
+
+  .presets {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .support {
+    padding: 1.75rem;
+  }
+}
