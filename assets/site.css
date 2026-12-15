@@ -665,8 +665,8 @@ p {
   font-size: 0.88em;
 }
 
-/* Contents: numbered in DM Mono like the catalog list; sub-topics run on one
-   wrapped line under their topic so the list stays short on a phone. */
+/* Contents: numbered in DM Mono like the catalog list; one vertical list,
+   each sub-topic on its own line under its topic. */
 
 .toc {
   margin: 2rem 0 0;
@@ -715,15 +715,13 @@ p {
 }
 
 .doc .toc ol ol {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.15rem 1rem;
   margin-top: 0.3rem;
   font-size: 0.9375rem;
 }
 
 .doc .toc ol ol li {
   margin: 0;
+  padding: 0.1rem 0;
 }
 
 /* Tables: rules like the fact lists. */
@@ -942,4 +940,34 @@ p {
 .books h3 a:hover {
   text-decoration: underline;
   text-underline-offset: 0.18em;
+}
+
+/* Round two (12/15): the front page list gets a small heading; the Overprint page leads with a price and a short description. */
+
+.intro .cat-head {
+  margin-top: 2.25rem;
+}
+
+.cat-head + .cat {
+  margin-top: 0.75rem;
+}
+
+.desc p + p {
+  margin-top: 1rem;
+}
+
+.desc .price {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+
+.desc .price + .terms {
+  margin-top: 0.15rem;
+  margin-bottom: 1.5rem;
+}
+
+.facts dt a {
+  color: var(--ink);
 }
