@@ -963,9 +963,8 @@ p {
   line-height: 1.3;
 }
 
-.desc .price + .terms {
-  margin-top: 0.15rem;
-  margin-bottom: 1.5rem;
+.desc p + .price {
+  margin-top: 1.5rem;
 }
 
 .facts dt a {
