@@ -26,18 +26,8 @@
 <div class="doc">
 <p>We encourage you to visit our <a href="../">Overprint theme documentation</a> for direct answers to your questions.</p>
 
-<form action="https://formsubmit.co/32bb32326ee519f27f4e57f907b47a29" method="POST" enctype="multipart/form-data">
+<form action="https://forms.studiomorgan.co/overprint-support" method="POST" enctype="multipart/form-data">
   <input type="hidden" name="theme" value="Overprint">
-  <input type="hidden" name="_subject" value="Overprint support request">
-  <input type="hidden" name="_autoresponse" value="Thanks for writing. We've received your request and will reply soon.
-
-While you wait, the Overprint documentation answers the most common setup and color questions: https://studiomorgan.co/overprint/
-
-If you're editing theme code, duplicate your theme first (Online Store &gt; Themes &gt; the three-dot menu &gt; Duplicate).
-
-Studio Morgan">
-  <input type="hidden" name="_template" value="table">
-  <input type="hidden" name="_next" value="https://studiomorgan.co/overprint/support/thanks/">
   <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
 
   <div class="field">
@@ -65,8 +55,54 @@ Studio Morgan">
     <input type="file" id="screenshots" name="screenshots" accept="image/*" multiple>
   </div>
 
+  <p class="note" id="form-status" role="alert" hidden></p>
+
   <button type="submit">Send request</button>
 </form>
+<script>
+(function () {
+  var form = document.querySelector('.doc form');
+  if (!form || !window.fetch || !window.FormData) return;
+  var status = document.getElementById('form-status');
+  var button = form.querySelector('button[type="submit"]');
+  var files = document.getElementById('screenshots');
+  var label = button.textContent;
+  var opened = Date.now();
+  var LIMIT = 15 * 1024 * 1024;
+  var FAIL = "We couldn't send your request. Please try again in a minute, or email hello@studiomorgan.co.";
+  function say(text) { status.textContent = text; status.hidden = !text; }
+  function tooBig() {
+    var total = 0;
+    for (var i = 0; i < files.files.length; i++) total += files.files[i].size;
+    return total > LIMIT;
+  }
+  function checkSize() {
+    if (tooBig()) { say('Screenshots can total 15 MB at most. Please remove one or choose smaller files, then send again.'); return false; }
+    say(''); return true;
+  }
+  function done() { button.disabled = false; button.textContent = label; button.style.opacity = ''; }
+  files.addEventListener('change', checkSize);
+  window.addEventListener('pageshow', done);
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    if (button.disabled) return;
+    if (!checkSize()) return;
+    var data = new FormData(form);
+    data.append('_elapsed', String(Date.now() - opened));
+    button.disabled = true; button.textContent = 'Sending…'; button.style.opacity = '0.6';
+    var abort = window.AbortController ? new AbortController() : null;
+    var timer = setTimeout(function () { if (abort) abort.abort(); }, 90000);
+    fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' }, signal: abort ? abort.signal : undefined })
+      .then(function (response) { return response.json().then(function (body) { return body; }, function () { return {}; }); })
+      .then(function (body) {
+        clearTimeout(timer);
+        if (body && body.ok) { window.location.href = body.next || 'thanks/'; return; }
+        done(); say((body && body.message) || FAIL);
+      })
+      .catch(function () { clearTimeout(timer); done(); say(FAIL); });
+  });
+})();
+</script>
 
 </div>
   </div>
